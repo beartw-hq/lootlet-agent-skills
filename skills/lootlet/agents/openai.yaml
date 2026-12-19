@@ -1,4 +1,4 @@
 interface:
   display_name: "Lootlet"
-  short_description: "Install and test game ads without registration"
-  default_prompt: "Use $lootlet to install and test the preview in my game. Ask before sending any data."
+  short_description: "Preview ad placements in an existing browser game"
+  default_prompt: "Use $lootlet to help monetize my existing game. Test one safe placement and ask before submitting anything."

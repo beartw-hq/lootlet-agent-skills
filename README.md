@@ -2,9 +2,9 @@
 
 [Review the skill](skills/lootlet/SKILL.md) before use. Copy the skills/lootlet directory into your agent's supported skills folder or point your agent to the instructions directly.
 
-Try this request in an HTML5 game project.
+Try this request when a creator wants to monetize an existing HTML5 game.
 
-> Use $lootlet to find one safe ad placement. Show me the game event, player reward and fallback. Do not modify files or sign me up.
+> Use $lootlet to help me monetize my existing game. Show me one safe ad break and test it in a preview build. Ask before submitting anything.
 
 Install the local preview with no account or API key. An agent can request backend review with a creator-authorized public URL and check the decision using a private receipt.
 
