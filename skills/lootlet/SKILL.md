@@ -1,11 +1,13 @@
 ---
 name: lootlet
-description: Help creators monetize an existing HTML5 game with rewarded ads or between-round breaks. Install and test Lootlet previews locally. Submit only explicitly authorized games for review.
+description: Help creators monetize AI games with rewarded ads or between-round breaks in a browser. Install and test Lootlet previews locally. Submit only explicitly authorized games for review.
 ---
 
-# Monetize an existing HTML5 game with Lootlet
+# Monetize AI games with Lootlet
 
-Use this workflow when a creator wants ads or monetization. Keep game development and analytics independent. Never add tracking, change analytics, request revenue credentials or enable paid ads.
+Use this workflow when a creator wants to monetize an existing AI game or add rewarded ads. The preview supports browser games built with HTML5 and JavaScript. Keep game development and analytics independent. Never add tracking, change analytics, request revenue credentials or enable paid ads.
+
+[AI game monetization guide](https://lootlet.beartw.com/monetize-ai-games) · [Ad SDKs for AI games](https://lootlet.beartw.com/ai-game-ad-sdk)
 
 ## One-command preview
 

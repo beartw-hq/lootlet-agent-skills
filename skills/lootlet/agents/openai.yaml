@@ -1,4 +1,4 @@
 interface:
   display_name: "Lootlet"
-  short_description: "Preview ad placements in an existing browser game"
-  default_prompt: "Use $lootlet to help monetize my existing game. Test one safe placement and ask before submitting anything."
+  short_description: "Test rewarded ads and monetization for AI games"
+  default_prompt: "Use $lootlet to help monetize my AI game. Test one safe placement and ask before submitting anything."
