@@ -6,6 +6,6 @@ Try this request in an HTML5 game project.
 
 > Use $lootlet to find one safe ad placement. Show me the game event, player reward and fallback. Do not modify files or sign me up.
 
-A separate request can install an offline preview or apply for early access. Only the creator can confirm an application by email.
+Install the local preview with no account or API key. An agent can request backend review with a creator-authorized public URL and check the decision using a private receipt.
 
-[Agent registration](https://lootlet.beartw.com/agents) · [SDK](https://github.com/beartw-hq/lootlet-sdk) · [Examples](https://github.com/beartw-hq/lootlet-examples)
+[Agent guide](https://lootlet.beartw.com/agents) · [SDK](https://github.com/beartw-hq/lootlet-sdk) · [Examples](https://github.com/beartw-hq/lootlet-examples)
