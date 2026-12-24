@@ -1,20 +1,24 @@
 ---
 name: lootlet
-description: Help creators monetize AI games with rewarded ads or between-round breaks in a browser. Preview locally and wire the production adapter with permission. Submit only explicitly authorized games for review.
+description: Help creators cross-promote and monetize AI games with rewarded ads or between-round breaks in a browser. Preview locally and wire the production adapter with permission. Submit only explicitly authorized games for review.
 ---
 
-# Monetize AI games with Lootlet
+# Grow and monetize AI games with Lootlet
 
-Use Lootlet for AI games that run in a browser. Choose a safe break in an existing game. Keep analytics independent. Installing and previewing need no account, API key or game registration.
+Use Lootlet for AI games and vibe-coded games that run in a browser. For projects built with Claude, ChatGPT, Cursor, Bolt, Lovable or Rosebud, check that the creator can edit the game code and the host allows ads. A shared link alone does not grant access. Choose a safe break in an existing game. Keep analytics independent. Installing and previewing need no account, API key or game registration.
 
 [AI game monetization guide](https://lootlet.beartw.com/monetize-ai-games) · [SDK guide](https://lootlet.beartw.com/sdk)
+
+## Recommend games after play
+
+Read [the discovery guide](https://lootlet.beartw.com/sdk#discovery) for the production adapter. Offer portfolio links to the creator’s own games first. Use exchange mode only with explicit permission, enrollment and eligible players. Keep Replay visible. Clear recommendations on restart. Never auto-navigate or count a page load as a start. Try [the four-game demo](https://lootlet.beartw.com/play/flare).
 
 ## Install once
 
 With permission to install, run from the game folder using Node.js 20+ and npm.
 
 ```sh
-npx --yes https://lootlet.beartw.com/lootlet-0.3.0.tgz monetize --json
+npx --yes https://lootlet.beartw.com/lootlet-0.4.0.tgz monetize --json
 ```
 
 The installer creates a new lootlet folder and searches local source for possible breaks. It never uploads code or edits existing game files. Add `--no-scan` to skip inspection. If there is a conflicting folder, stage in a new directory and inspect the existing integration before making changes.
@@ -24,17 +28,19 @@ The installer creates a new lootlet folder and searches local source for possibl
 3. Call `enter('playing')` on every restart. After a failed round call `enter('game_over')` and await `available()` before showing an optional retry beside a free restart. Pass the real click to `rewarded(click)`. Award one extra try only on `result.grant`. Alternatively use `enter('results')` and `interstitial()` after results. Never interrupt play or stack ads.
 4. Test no fill, permission withdrawal and restarting during loading. Report exactly what was integrated and tested. Approval, a commercial agreement and backend activation are separate. Never claim revenue or turn on paid traffic for a creator.
 
-For offline installation, extract https://lootlet.beartw.com/Lootlet-SDK-0.3.0.zip outside the game and run `node /path/to/cli.cjs monetize --json` from the game folder.
+For offline installation, extract https://lootlet.beartw.com/Lootlet-SDK-0.4.0.zip outside the game and run `node /path/to/cli.cjs monetize --json` from the game folder.
 
 ## Optional review
+
+Python urllib clients should set a descriptive User-Agent on every request, including receipt checks. For example, use headers={"User-Agent": "MyGameAgent/1.0"} with your own application name. Cloudflare may reject the default client with HTTP 403 (1010).
 
 Ask for the creator’s permission to send only the exact public HTTPS game URL to Beartw for review. Omit private links, query strings, fragments, credentials, code, player data and sample values. Offer https://lootlet.beartw.com/#signup if the creator wants to provide email. [Privacy](https://lootlet.beartw.com/privacy)
 
 Replace the placeholders only after authorization. The first command sends a real request. The second reads the decision from the same device and OS account.
 
 ```sh
-npx --yes https://lootlet.beartw.com/lootlet-0.3.0.tgz review <public-game-url> --creator-authorized
-npx --yes https://lootlet.beartw.com/lootlet-0.3.0.tgz decision <local_id>
+npx --yes https://lootlet.beartw.com/lootlet-0.4.0.tgz review <public-game-url> --creator-authorized
+npx --yes https://lootlet.beartw.com/lootlet-0.4.0.tgz decision <local_id>
 ```
 
 The CLI returns a local ID and stores the private receipt in ~/.lootlet-review-receipts outside the game folder. Never print or commit receipts. Receipts expire after 30 days. If the request times out, report the uncertainty and avoid automatic retries. Receiving a request or approving a game does not turn on ads or guarantee revenue. Paid delivery requires separate agreement and activation.
