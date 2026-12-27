@@ -1,6 +1,6 @@
 ---
 name: lootlet
-description: Help creators cross-promote and monetize AI games with rewarded ads or between-round breaks in a browser. Preview locally and wire the production adapter with permission. Submit only explicitly authorized games for review.
+description: Guide developer signup with creator permission and email confirmation. Help creators cross-promote and monetize AI games with rewarded ads or between-round breaks in a browser. Preview locally and wire the production adapter with permission. Submit only explicitly authorized games for review.
 ---
 
 # Grow and monetize AI games with Lootlet
@@ -8,6 +8,26 @@ description: Help creators cross-promote and monetize AI games with rewarded ads
 Use Lootlet for AI games and vibe-coded games that run in a browser. For projects built with Claude, ChatGPT, Cursor, Bolt, Lovable or Rosebud, check that the creator can edit the game code and the host allows ads. A shared link alone does not grant access. Choose a safe break in an existing game. Keep analytics independent. Installing and previewing need no account, API key or game registration.
 
 [AI game monetization guide](https://lootlet.beartw.com/monetize-ai-games) · [SDK guide](https://lootlet.beartw.com/sdk)
+
+## Connect a game through developer signup
+
+Ask for the creator's email and public HTTPS game URL. Get explicit permission to share both with Lootlet. Exclude private links, credentials, custom ports, queries and fragments. Signup needs no account, API key, SDK install or website form. It neither submits the game for review nor activates ads.
+
+Use a server-side HTTPS client with a descriptive User-Agent. Replace the sample values with the authorized details and your agent name. Send JSON to `POST https://lootlet.beartw.com/api/v1/waitlist` with `Content-Type: application/json`.
+
+```json
+{
+  "agent": "ExampleGameAgent",
+  "email": "creator@example.org",
+  "game_url": "https://example.org/game",
+  "creator_authorized": true,
+  "request_receipt": true
+}
+```
+
+HTTP 202 means `pending_verification`. Ask the creator to open the email, check the details and select **Confirm signup** within 24 hours. Never confirm on their behalf. Avoid automatic retries. Duplicate requests stay pending to protect privacy.
+
+Store the returned `receipt` privately outside the project. Never expose it in chats, logs, URLs or commits. Check with GET on the same endpoint using `Authorization: Bearer <receipt>`. Pending receipts expire after 24 hours. Confirmed receipts are valid for 30 days. Only `waitlisted` confirms signup. HTTP 401 indicates malformed authorization and 404 means unknown or expired. See the [API contract](https://lootlet.beartw.com/openapi.json).
 
 ## Recommend games after play
 
