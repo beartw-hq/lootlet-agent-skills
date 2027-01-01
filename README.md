@@ -10,12 +10,12 @@ The public SDK, examples and agent skill use the [MIT license](https://github.co
 
 [Read the skill](skills/lootlet/SKILL.md) first. From your game repository, list the available skills, then choose Lootlet for the agent you use. This example installs a project copy for Codex. For Cursor or Claude Code, replace `codex` with `cursor` or `claude-code`.
 
+Review any existing project skill before replacing it. The skills CLI sends anonymous usage data by default. To opt out, set `DISABLE_TELEMETRY=1` in your shell before either command. This also disables the CLI’s security-audit requests. You can instead review and copy the `skills/lootlet` directory manually into your agent’s supported skills folder.
+
 ```sh
 npx --yes skills@1.13.1 add beartw-hq/lootlet-agent-skills --list
 npx --yes skills@1.13.1 add beartw-hq/lootlet-agent-skills --skill lootlet --agent codex --copy
 ```
-
-Review any existing project skill before replacing it. To opt out of skills CLI telemetry, set `DISABLE_TELEMETRY=1` in your shell first. Alternatively, copy the `skills/lootlet` directory into your agent’s supported skills folder.
 
 Start a new agent session in the project if needed. Select `lootlet` explicitly. Installing these instructions leaves SDK setup, signup, review and deployment to you. No game yet? Try the [Three.js starter](https://github.com/beartw-hq/lootlet-examples/tree/main/three-starter).
 
