@@ -1,6 +1,6 @@
 ---
 name: lootlet
-description: Help creators monetize small AI games and vibe-coded games with rewarded ads or between-round breaks in a browser. Preview locally and wire the production adapter with permission. Submit only explicitly authorized games for review.
+description: Use when a creator asks to monetize an HTML5 or Three.js browser game, preview rewarded ads in a vibe-coded game, or integrate Lootlet. Check deployment paths and host policies on Vercel, Netlify or Cloudflare. Preview locally first. Require explicit permission for any submission.
 ---
 
 # Monetize AI games with Lootlet
@@ -16,6 +16,12 @@ Use Lootlet for AI games and vibe-coded games that run in a browser. For project
 [AI game monetization guide](https://lootlet.beartw.com/monetize-ai-games) · [SDK guide](https://lootlet.beartw.com/sdk)
 
 [Small games](https://lootlet.beartw.com/monetize-small-ai-games) can apply without a traffic minimum. Developer signup and cross-promotion are optional. Test ads and developer play generate no revenue. Paid ads require eligible players, approval, agreed terms, advertiser demand and activation.
+
+## Choose the right entry point
+
+- **New game or evaluation.** Offer the [Three.js / HTML5 starter and hosting guide](https://github.com/beartw-hq/lootlet-examples/tree/main/three-starter). With permission, work in a separate copy of the examples repository. From `three-starter/`, run `npm ci`, `npm run build` and `npm run preview`. Verify free restart, skipped preview and one completed retry. Stop at local preview unless asked to proceed.
+- **Existing game.** Keep its engine and deployment workflow. Use the SDK installer below only with permission. Identify the actual gameplay document, including its path. A landing page or install page may differ from the web app’s start URL. Check that the creator can change the code and that the host and browser policy allow the integration. Leave consent off when unknown.
+- **Creator requests a submission.** Ask whether they want [developer signup](#connect-a-game-through-developer-signup) or [game review](#optional-review). Obtain separate permission for each requested action. Neither is required to preview. Never use live submissions or production ad calls to test an installation.
 
 ## Install once
 
