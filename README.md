@@ -1,5 +1,11 @@
 # Monetize AI games with a coding agent
 
+Start with a [choice of modes](skills/lootlet/SKILL.md#help-the-creator-choose). One SDK supports free cross-promotion, optional creator-owned tips and rewarded ads (preview only). Try this prompt after installing the skill.
+
+> Use $lootlet to help me choose an end card. Ask my goal and whether I already know my typical daily player count. Explain what can work now, what needs approval and how to choose none. Keep replay free. Stop before installing, submitting or saving anything.
+
+The creator [saves choices privately](https://lootlet.beartw.com/modes) after verification and enrollment. Never give an agent the creator key.
+
 **Creator terms.** Creators keep **80% of net ad revenue**. The **$25 minimum payout** applies to confirmed unpaid earnings in USD. No traffic minimum to apply. Approval, written terms, eligible players, demand and activation are required. Test ads and self-play earn nothing. Timing, payment method and country support are confirmed before activation.
 
 [Pricing](https://lootlet.beartw.com/pricing) · [Payouts](https://lootlet.beartw.com/payouts) · [Eligibility](https://lootlet.beartw.com/eligibility) · [Terms](https://lootlet.beartw.com/terms) · [Compare options](https://lootlet.beartw.com/compare) · [Sample report](https://lootlet.beartw.com/earnings)
